@@ -35,19 +35,19 @@ To analyze BlinkIT grocery sales data and identify:
 
 | Task | Description |
 |---|---|
-| 3.1 | Find out which types of products are selling more |
-| 3.2 | Find out which types of outlets are performing better |
-| 3.3 | Understand whether product visibility, weight, ratings, and outlet characteristics are connected with sales |
-| 3.4 | Compare better-performing and lower-performing products and outlets to understand the difference |
+| 1 | Find out which types of products are selling more |
+| 2 | Find out which types of outlets are performing better |
+| 3 | Understand whether product visibility, weight, ratings, and outlet characteristics are connected with sales |
+| 4 | Compare better-performing and lower-performing products and outlets to understand the difference |
 
 ### Help Management Make Better Business Decisions
 
 | Task | Description |
 |---|---|
-| 4.1 | Identify the products that are contributing more to sales |
-| 4.2 | Identify the outlets and locations that are performing better |
-| 4.3 | Identify products, outlets, and areas where performance can be improved |
-| 4.4 | Provide practical suggestions to improve sales and overall business performance |
+| 1 | Identify the products that are contributing more to sales |
+| 2 | Identify the outlets and locations that are performing better |
+| 3 | Identify products, outlets, and areas where performance can be improved |
+| 4 | Provide practical suggestions to improve sales and overall business performance |
 
 ---
 
@@ -170,5 +170,5 @@ Blinkit_Grocery_Analysis/
 
 ## Author
 
-**Mohammed Aasim Qureshi**
+**Mohammed Aazib Qureshi**
 GitHub: [aazibqureshi](https://github.com/aazibqureshi)
